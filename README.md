@@ -1,11 +1,43 @@
+# About
+
+This is a template repository for building JavaScript web applications.
+
+Ready dependencies: 
+- **html-webpack-plugin** for HTML handling  
+- **webpack-dev-server** for automatic refreshes   
+- **style-loader** & **css-loader** for CSS handling  
+- **webpack-merge** for splitting config file between common, development, and production components
+
 # Quickstart Guide
 
-TBA
+Select "Use this template" > "Create a new repository".
+
+Name the new repository
+
+Select "Code" and copy the SSH key.
+
+In your terminal, navigate to the parent folder where you wish to keep the cloned directory and use the command:
+
+git clone copied-ssh-key-goes-here
+
+Navigate into cloned folder and run npx webpack
 
 ## Scripts
-npm run dev  
-npm run build  
-npm run deploy (see below)
+> $ npm run dev  
+
+Switch to mode: development, compile live, and view live page at http://localhost:8080/ .
+
+> $ npm run build  
+
+Switch to mode: production, and compile.
+
+> $ npm run deploy 
+
+Push the subtree to the gh-pages branch (see below).  
+
+## Assets Cheatsheet
+
+html-loader if referencing image files in the HTML
 
 ## Deploying to GitHub Pages
 
@@ -21,9 +53,9 @@ npm run deploy (see below)
 
    > $ git checkout gh-pages && git merge main --no-edit
 
-4. (TBA with Script!) Bundle
+4. Bundle the deployment version:
 
-   > $ npx webpack
+   > $ npm run deploy
 
 5. Push deployment subtree branch, then return to main:
 
